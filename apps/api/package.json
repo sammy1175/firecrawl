@@ -70,7 +70,7 @@
     "tsx": "^4.20.3",
     "undici-types": "^7.16.0",
     "vite-tsconfig-paths": "^6.1.1",
-    "vitest": "^4.1.9"
+    "vitest": "^4.1.11"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.84",
